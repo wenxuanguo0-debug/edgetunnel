@@ -1,7 +1,6 @@
 name = "gate-edt2"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
-compatibility_flags = ["nodejs_compat"]
 keep_vars = true
 
 [observability]
