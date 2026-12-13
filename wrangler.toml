@@ -10,3 +10,7 @@ enabled = true
 [[kv_namespaces]]
 binding = "KV"
 id = "0282caae03504d16bf497ed5e305594c"
+
+[vars]
+ADMIN = "YcGomNYeUYmtI0q1"
+UUID = "a95255a0-35e3-4fd1-b340-2c20cba6d881"
