@@ -1,14 +1,12 @@
 name = "gate-edt2"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
+compatibility_flags = ["nodejs_compat"]
 keep_vars = true
+
+[observability]
+enabled = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "0282caae03504d16bf497ed5e305594c"
-
-
-
-
-
-
